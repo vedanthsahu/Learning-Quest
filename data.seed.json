@@ -9366,6 +9366,195 @@
           ]
         }
       ]
+    },
+    {
+      "id": "techolution",
+      "name": "Techolution Codex Interview Sprint",
+      "subtitle": "A tracked, practical preparation path for the upcoming interview",
+      "color": "#7C3AED",
+      "parts": [
+        {
+          "name": "PART 0 -- Sprint Setup",
+          "topics": [
+            {
+              "num": "0",
+              "title": "Interview Sprint Tracker and Readiness Rubric",
+              "status": "not_started",
+              "notes": "",
+              "dateCompleted": null,
+              "contentFile": "content/techolution/front_matter.md",
+              "estMinutes": 15,
+              "scrollPct": 0,
+              "activeSeconds": 0,
+              "highlights": []
+            }
+          ]
+        },
+        {
+          "name": "PART I -- Language and Backend Foundations",
+          "topics": [
+            {
+              "num": "1",
+              "title": "JavaScript, TypeScript, and Language Fundamentals",
+              "status": "not_started",
+              "notes": "",
+              "dateCompleted": null,
+              "contentFile": "content/techolution/ch01_language_fundamentals.md",
+              "estMinutes": 30,
+              "scrollPct": 0,
+              "activeSeconds": 0,
+              "highlights": []
+            },
+            {
+              "num": "2",
+              "title": "Python and Backend Engineering",
+              "status": "not_started",
+              "notes": "",
+              "dateCompleted": null,
+              "contentFile": "content/techolution/ch02_python_backend.md",
+              "estMinutes": 35,
+              "scrollPct": 0,
+              "activeSeconds": 0,
+              "highlights": []
+            },
+            {
+              "num": "3",
+              "title": "APIs, HTTP, and Asynchronous Systems",
+              "status": "not_started",
+              "notes": "",
+              "dateCompleted": null,
+              "contentFile": "content/techolution/ch03_apis_async.md",
+              "estMinutes": 35,
+              "scrollPct": 0,
+              "activeSeconds": 0,
+              "highlights": []
+            }
+          ]
+        },
+        {
+          "name": "PART II -- Data and Architecture",
+          "topics": [
+            {
+              "num": "4",
+              "title": "Data Structures, Algorithms, and Problem Solving",
+              "status": "not_started",
+              "notes": "",
+              "dateCompleted": null,
+              "contentFile": "content/techolution/ch04_dsa.md",
+              "estMinutes": 45,
+              "scrollPct": 0,
+              "activeSeconds": 0,
+              "highlights": []
+            },
+            {
+              "num": "5",
+              "title": "Databases, SQL, and Data Modeling",
+              "status": "not_started",
+              "notes": "",
+              "dateCompleted": null,
+              "contentFile": "content/techolution/ch05_databases_sql.md",
+              "estMinutes": 40,
+              "scrollPct": 0,
+              "activeSeconds": 0,
+              "highlights": []
+            },
+            {
+              "num": "6",
+              "title": "System Design and Architecture",
+              "status": "not_started",
+              "notes": "",
+              "dateCompleted": null,
+              "contentFile": "content/techolution/ch06_system_design.md",
+              "estMinutes": 45,
+              "scrollPct": 0,
+              "activeSeconds": 0,
+              "highlights": []
+            }
+          ]
+        },
+        {
+          "name": "PART III -- AI and Cloud Engineering",
+          "topics": [
+            {
+              "num": "7",
+              "title": "AI Applications, LLMs, and RAG",
+              "status": "not_started",
+              "notes": "",
+              "dateCompleted": null,
+              "contentFile": "content/techolution/ch07_ai_llm_rag.md",
+              "estMinutes": 40,
+              "scrollPct": 0,
+              "activeSeconds": 0,
+              "highlights": []
+            },
+            {
+              "num": "8",
+              "title": "Agents, Tool Use, and MCP",
+              "status": "not_started",
+              "notes": "",
+              "dateCompleted": null,
+              "contentFile": "content/techolution/ch08_agents_mcp.md",
+              "estMinutes": 35,
+              "scrollPct": 0,
+              "activeSeconds": 0,
+              "highlights": []
+            },
+            {
+              "num": "9",
+              "title": "Cloud, Containers, CI/CD, and DevOps",
+              "status": "not_started",
+              "notes": "",
+              "dateCompleted": null,
+              "contentFile": "content/techolution/ch09_cloud_devops.md",
+              "estMinutes": 40,
+              "scrollPct": 0,
+              "activeSeconds": 0,
+              "highlights": []
+            }
+          ]
+        },
+        {
+          "name": "PART IV -- Production and Interview Readiness",
+          "topics": [
+            {
+              "num": "10",
+              "title": "Security, Testing, and Observability",
+              "status": "not_started",
+              "notes": "",
+              "dateCompleted": null,
+              "contentFile": "content/techolution/ch10_security_testing_observability.md",
+              "estMinutes": 40,
+              "scrollPct": 0,
+              "activeSeconds": 0,
+              "highlights": []
+            },
+            {
+              "num": "11",
+              "title": "Communication, Case Studies, and Behavioral Interviews",
+              "status": "not_started",
+              "notes": "",
+              "dateCompleted": null,
+              "contentFile": "content/techolution/ch11_communication_case_study.md",
+              "estMinutes": 30,
+              "scrollPct": 0,
+              "activeSeconds": 0,
+              "highlights": []
+            },
+            {
+              "num": "12",
+              "title": "Mock Interview, Final Revision, and Readiness",
+              "status": "not_started",
+              "notes": "",
+              "dateCompleted": null,
+              "contentFile": "content/techolution/ch12_mock_interview.md",
+              "estMinutes": 75,
+              "scrollPct": 0,
+              "activeSeconds": 0,
+              "highlights": []
+            }
+          ]
+        }
+      ]
     }
   ],
   "challengeSeries": {

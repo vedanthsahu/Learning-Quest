@@ -621,6 +621,170 @@ export const QUIZZES = [
       },
     ],
   },
+  {
+    id: "techolution-part1",
+    bookId: "techolution",
+    partIndex: 1,
+    partName: "Part I — Language and Backend Foundations",
+    questions: [
+      {
+        q: "Why should mutable default arguments be avoided in Python?",
+        options: [
+          "They are created once at function definition and shared across calls",
+          "They make Python reject the function at import time",
+          "They are always copied by the garbage collector",
+          "They only work in async functions",
+        ],
+        correct: 0,
+        explain: "A mutable default object is evaluated once and can retain mutations between calls; use None and create the object inside the function.",
+      },
+      {
+        q: "What is the safest way to handle data received from an external API in TypeScript?",
+        options: [
+          "Cast it to the expected interface with `as`",
+          "Validate it at runtime and narrow it to a known shape",
+          "Use `any` so the compiler does not block the request",
+          "Trust the producer because TypeScript is runtime-safe",
+        ],
+        correct: 1,
+        explain: "Type assertions do not validate runtime data; parsing and validation are required at the system boundary.",
+      },
+      {
+        q: "Which operation should be kept out of an async event loop?",
+        options: [
+          "An awaited network request",
+          "A CPU-heavy image transformation",
+          "An awaited database query using an async driver",
+          "A short in-memory calculation",
+        ],
+        correct: 1,
+        explain: "CPU-heavy work blocks the event loop; move it to a process pool or worker while keeping I/O asynchronous.",
+      },
+    ],
+  },
+  {
+    id: "techolution-part2",
+    bookId: "techolution",
+    partIndex: 2,
+    partName: "Part II — Data and Architecture",
+    questions: [
+      {
+        q: "Which index best supports filtering by customer and ordering by newest order?",
+        options: [
+          "An index only on status",
+          "A composite index on (customer_id, created_at DESC)",
+          "An index only on created_at",
+          "No index; sorting is always free",
+        ],
+        correct: 1,
+        explain: "The composite index matches both the filter and the sort, avoiding a separate sort for that query.",
+      },
+      {
+        q: "What should a system-design interview establish before selecting technologies?",
+        options: [
+          "The exact vendor and region",
+          "Requirements, assumptions, scale, and correctness constraints",
+          "A diagram with every possible service",
+          "The cheapest possible database",
+        ],
+        correct: 1,
+        explain: "Requirements and constraints determine which trade-offs matter; technology choices should follow them.",
+      },
+      {
+        q: "Why can a retry become unsafe?",
+        options: [
+          "Retries always increase latency",
+          "A non-idempotent operation may execute twice",
+          "Retries only work with GET requests",
+          "Retries bypass authentication",
+        ],
+        correct: 1,
+        explain: "A retry can duplicate a real side effect unless the operation is idempotent or protected by an idempotency key.",
+      },
+    ],
+  },
+  {
+    id: "techolution-part3",
+    bookId: "techolution",
+    partIndex: 3,
+    partName: "Part III — AI and Cloud Engineering",
+    questions: [
+      {
+        q: "Which component is essential in a RAG system beyond the model itself?",
+        options: [
+          "A retrieval and authorization pipeline",
+          "A larger prompt only",
+          "A single vector without metadata",
+          "A hard-coded answer list",
+        ],
+        correct: 0,
+        explain: "RAG correctness depends on authorized retrieval, chunking, reranking, context assembly, and evaluation—not only generation.",
+      },
+      {
+        q: "When should a deterministic workflow be preferred to an agent?",
+        options: [
+          "Whenever the task has a known sequence of steps",
+          "Whenever a model is available",
+          "Only for tasks with no external tools",
+          "Never; agents are always more flexible",
+        ],
+        correct: 0,
+        explain: "Known workflows are easier to test, control, and cost; agents are justified when action selection must adapt.",
+      },
+      {
+        q: "What is the best guardrail for an irreversible agent action?",
+        options: [
+          "A longer prompt",
+          "A human approval showing the exact action and consequence",
+          "A retry loop",
+          "A generic warning in the log",
+        ],
+        correct: 1,
+        explain: "Irreversible actions need explicit authorization, a clear preview, and auditability.",
+      },
+    ],
+  },
+  {
+    id: "techolution-part4",
+    bookId: "techolution",
+    partIndex: 4,
+    partName: "Part IV — Production and Interview Readiness",
+    questions: [
+      {
+        q: "Which is a strong production alert?",
+        options: [
+          "CPU is above 70%",
+          "A user-visible error budget is being consumed",
+          "A log file exists",
+          "A container is running",
+        ],
+        correct: 1,
+        explain: "Alerts should represent user-visible impact or a meaningful reliability risk and include a runbook.",
+      },
+      {
+        q: "What should follow an uncertain technical answer?",
+        options: [
+          "A confident guess",
+          "A verification plan and the evidence you would seek",
+          "A change of subject",
+          "A claim that no answer exists",
+        ],
+        correct: 1,
+        explain: "Good judgment includes identifying uncertainty and describing how to resolve it.",
+      },
+      {
+        q: "What is the strongest evidence that a system-design decision worked?",
+        options: [
+          "The diagram looked complete",
+          "A measured outcome and a documented trade-off",
+          "The team chose the newest technology",
+          "The implementation had many services",
+        ],
+        correct: 1,
+        explain: "A decision is credible when it has measurable evidence, clear constraints, and acknowledged trade-offs.",
+      },
+    ],
+  },
 ];
 
 export function quizForPart(bookId, partIndex) {

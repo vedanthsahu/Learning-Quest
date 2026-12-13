@@ -17,6 +17,7 @@ const BOOK_NAME_MAP = [
   [/Python\s+Backend(?:\s+Engineering)?\s+Handbook/i, "pbh"],
   [/Cloud\s+Engineering\s+Playbook/i, "cep"],
   [/DSA\s+Engineering\s+Handbook/i, "dsa"],
+  [/Techolution\s+Codex/i, "techolution"],
 ];
 
 function resolveBookName(name) {
